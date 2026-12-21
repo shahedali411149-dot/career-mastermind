@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Career Mastermind</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+    body { background: #f4f7fb; color: #1e293b; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #1d4ed8, #4f46e5); color: #fff; text-align: center; padding: 50px 20px; }
+    header h1 { font-size: 2rem; margin-bottom: 10px; }
+    header p { max-width: 550px; margin: 0 auto 20px; opacity: 0.92; }
+    .btn { background: #fff; color: #1d4ed8; border: none; padding: 12px 24px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 1rem; }
+    .container { max-width: 900px; margin: 30px auto; padding: 0 16px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .card { background: #fff; padding: 22px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+    .card h3 { color: #1d4ed8; margin-bottom: 8px; }
+    #tip-box { max-width: 600px; margin: 16px auto 0; background: rgba(255,255,255,0.16); padding: 12px; border-radius: 8px; display: none; }
+    footer { text-align: center; padding: 20px; color: #64748b; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Career Mastermind</h1>
+    <p>A modern platform for career guidance, skill development, and professional mentorship.</p>
+    <button class="btn" onclick="showTip()">Get Daily Career Tip</button>
+    <div id="tip-box"></div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h3>Career Guidance</h3>
+      <p>Clear roadmaps to help you choose the right path and achieve your goals.</p>
+    </div>
+    <div class="card">
+      <h3>Skill Development</h3>
+      <p>Learn practical digital and professional skills step by step.</p>
+    </div>
+    <div class="card">
+      <h3>Mentorship</h3>
+      <p>Smart strategies and expert insights for long-term career success.</p>
+    </div>
+  </main>
+
+  <footer>&copy; 2026 Career Mastermind. Built by Shahed Ali.</footer>
+
+  <script>
+    const tips = [
+      "Consistency beats talent—practice your core skill for 30 minutes every day.",
+      "Build real projects and showcase them on GitHub to prove your skills.",
+      "Focus on solving real problems, and career growth will follow naturally."
+    ];
+    function showTip() {
+      const box = document.getElementById("tip-box");
+      box.style.display = "block";
+      box.textContent = tips[Math.floor(Math.random() * tips.length)];
+    }
+  </script>
+</body>
+</html>
